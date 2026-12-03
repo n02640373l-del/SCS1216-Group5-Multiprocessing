@@ -1,4 +1,5 @@
-# SCS1216-Group5-Multiprocessing
+# Beating the Deadline Rush
+SCS1216-Group5-Multiprocessing
 | Student_Name | Student_Number |
 | --- | --- |
 | Faith Mapiye | N02641586C |
